@@ -46,11 +46,11 @@ At STScI, I lead the Terra Research Group, which seeks to understand the evoluti
 *Current members*
 
 - **Lakeisha M. Ramos Rosado** (since 2022): Johns Hopkins University graduate student (co-supervised with Prof. David Sing).
-- **Aislyn Bell** (since 2025): Johns Hopkins University graduate student (co-supervised with Prof. Meredith MacGregor).
 - **Lauren Miller** (since 2026): STScI staff member.
 
 *Previous members*
 
+- **Aislyn Bell** (2025-2026): Johns Hopkins University graduate student (co-supervised with Prof. Meredith MacGregor).
 - **Sierra Gomez** (2025-2026): STScI staff member.
 - **Paul Huwe** (2025): STScI staff member.
 - **William Grant** (Summer Internship 2025): Amherst College undergraduate student.
