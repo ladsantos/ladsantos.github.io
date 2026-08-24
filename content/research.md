@@ -4,10 +4,6 @@ permalink: /research/
 comments: false
 ---
 
-> **Prospective grad students:** I am not currently looking to hire a graduate student. However, if you have your own funding and would like to work with me, please reach out.
->
-> **Prospective postdocs:** I will recruit a postdoc sometime in Fall 2026. Keep checking this space.
-
 I am interested in several topics related to extrasolar planets (exoplanets), their atmospheres, and  stars similar to the Sun (solar twins).
 
 Atmospheric escape and outflows
