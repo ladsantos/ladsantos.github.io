@@ -18,7 +18,7 @@ searchHidden: false
 
 ---
 
-The year of 2026 is almost at its end, and I write this in a crips Christmas morning as I finally find some time free of work and distractions. The Fall semester was pretty busy this year, but my collaborators and I had a good run of peer-reviewed manuscripts recently accepted for publication or published.
+The year of 2026 is almost at its end, and I write this in a crisp Christmas morning as I finally find some time free of work and distractions. The Fall semester was pretty busy this year, but my collaborators and I had a good run of peer-reviewed manuscripts recently accepted for publication or published.
 
 First, we had two important papers that came out of the WINERED Helium Consortium that define the best that the instrument can do: the detections of escaping helium in the sub-Neptune GJ 3090b ([Vissapragada et al.](https://scixplorer.org/abs/2026arXiv260914704V/abstract)) and the in the super-Earth LHS 1140b ([Cherubim et al.](https://scixplorer.org/abs/2026Sci...393..998C/abstract)), the latter arguably the most contentious one. Besides the implications for atmospheric composition and classification, I think one of the most important conclusions is that the upper atmospheres of exoplanets, just like our own, can be variable.
 
