@@ -1,5 +1,5 @@
 baseURL = "https://ladsantos.github.io/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Leonardo A. Dos Santos"
 theme = "papermod"
 logo = "/img/Leo-logo.png"
