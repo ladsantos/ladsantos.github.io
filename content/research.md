@@ -41,6 +41,7 @@ At STScI, I lead the Terra Research Group, which seeks to understand the evoluti
 
 *Current members*
 
+- Dr. **Julie Inglis** (since 2027): STScI Postdoctoral Associate.
 - **Lakeisha M. Ramos Rosado** (since 2022): Johns Hopkins University graduate student (co-supervised with Prof. David Sing).
 - **Lauren Miller** (since 2026): STScI staff member.
 
